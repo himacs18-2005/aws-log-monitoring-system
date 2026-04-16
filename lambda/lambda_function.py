@@ -4,7 +4,7 @@ import gzip
 import boto3
 
 sns = boto3.client('sns')
-TOPIC_ARN = "YOUR_SNS_TOPIC_ARN"
+TOPIC_ARN = "arn:aws:sns:ap-south-1:957325809540:log-alerts"
 
 def lambda_handler(event, context):
     data = base64.b64decode(event['awslogs']['data'])
